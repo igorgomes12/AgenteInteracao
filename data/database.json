@@ -1,0 +1,125 @@
+{
+  "produto": [
+    {
+      "produto_nome": "CDC",
+      "sinonimos": [
+        "Financiamento",
+        "Crédito Direto ao Consumidor"
+      ],
+      "produto_atributos": [
+        {
+          "nome": "taxa_juros",
+          "sinonimos": [
+            "custo efetivo",
+            "taxa mensal",
+            "juros",
+            "CET"
+          ]
+        },
+        {
+          "nome": "prazo_pagamento",
+          "sinonimos": [
+            "vencimento",
+            "num_parcelas",
+            "período"
+          ]
+        }
+      ],
+      "bem": [
+        {
+          "bem_nome": "Veiculo",
+          "bem_sinonimos": [
+            "Carro",
+            "Automóvel",
+            "Garantia Móvel"
+          ],
+          "bem_atributos": [
+            {
+              "nome": "placa",
+              "sinonimos": [
+                "identificacao_veicular",
+                "registro"
+              ]
+            },
+            {
+              "nome": "ano_fabricacao",
+              "sinonimos": [
+                "modelo_ano",
+                "idade_veiculo"
+              ]
+            },
+            {
+              "nome": "combustivel",
+              "sinonimos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produto_nome": "Credito_Pessoal",
+      "sinonimos": [
+        "Empréstimo Pessoal",
+        "Crédito Consignado"
+      ],
+      "produto_atributos": [
+        {
+          "nome": "taxa_juros",
+          "sinonimos": [
+            "juros",
+            "taxa"
+          ]
+        },
+        {
+          "nome": "valor_maximo",
+          "sinonimos": [
+            "limite",
+            "teto"
+          ]
+        }
+      ],
+      "bem": []
+    },
+    {
+      "produto_nome": "Consorcio",
+      "sinonimos": [
+        "Consórcio de Veículos",
+        "Consórcio Imobiliário"
+      ],
+      "produto_atributos": [
+        {
+          "nome": "prazo_total",
+          "sinonimos": [
+            "duração",
+            "período total"
+          ]
+        },
+        {
+          "nome": "taxa_administracao",
+          "sinonimos": [
+            "taxa admin",
+            "custo administrativo"
+          ]
+        }
+      ],
+      "bem": [
+        {
+          "bem_nome": "Veiculo",
+          "bem_sinonimos": [
+            "Carro",
+            "Moto"
+          ],
+          "bem_atributos": [
+            {
+              "nome": "valor_bem",
+              "sinonimos": [
+                "preço",
+                "valor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

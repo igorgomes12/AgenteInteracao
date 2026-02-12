@@ -1,0 +1,64 @@
+{
+  "exemplos_consultas_com_operadores": [
+    {
+      "descricao": "Contratos com valor financiado maior ou igual a 50000",
+      "filtro": {
+        "valor_financiado": ">= 50000"
+      }
+    },
+    {
+      "descricao": "Contratos com atraso maior que 15 dias",
+      "filtro": {
+        "dias_atraso": "> 15"
+      }
+    },
+    {
+      "descricao": "Contratos com taxa de juros mensal menor que 2%",
+      "filtro": {
+        "taxa_juros_mensal": "< 2.0"
+      }
+    },
+    {
+      "descricao": "Veículos com valor avaliado entre 50000 e 80000",
+      "filtro": {
+        "veiculo.valor_avaliado": ">= 50000",
+        "veiculo.valor_avaliado_max": "<= 80000"
+      }
+    },
+    {
+      "descricao": "Contratos com prazo menor ou igual a 48 meses",
+      "filtro": {
+        "prazo_pagamento": "<= 48"
+      }
+    },
+    {
+      "descricao": "Veículos tipo Pesado com valor maior que 100000",
+      "filtro": {
+        "veiculo.tipo": "= Pesado",
+        "valor_financiado": "> 100000"
+      }
+    },
+    {
+      "descricao": "Contratos sem atraso (dias_atraso = 0)",
+      "filtro": {
+        "dias_atraso": "= 0"
+      }
+    },
+    {
+      "descricao": "Contratos com atraso diferente de zero",
+      "filtro": {
+        "dias_atraso": "!= 0"
+      }
+    }
+  ],
+  "formato_operador": {
+    "explicacao": "Os valores com operadores devem ser strings no formato: 'OPERADOR VALOR'",
+    "operadores_validos": ["=", "!=", ">", "<", ">=", "<="],
+    "exemplos": [
+      ">= 50000",
+      "< 2.0",
+      "!= 0",
+      "= Pesado"
+    ]
+  }
+}

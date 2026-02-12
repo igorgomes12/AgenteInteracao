@@ -1,0 +1,44 @@
+{
+  "produtos": {
+    "CDC": {
+      "nomes_alternativos": ["cdc", "financiamento", "crédito direto", "credito direto", "crédito direto ao consumidor"],
+      "descricao": "Crédito Direto ao Consumidor"
+    },
+    "Credito_Pessoal": {
+      "nomes_alternativos": ["crédito pessoal", "credito pessoal", "empréstimo pessoal", "emprestimo pessoal", "crédito consignado", "credito consignado", "consignado"],
+      "descricao": "Crédito Pessoal"
+    },
+    "Consorcio": {
+      "nomes_alternativos": ["consórcio", "consorcio", "consórcio de veículos", "consorcio de veiculos", "consórcio imobiliário", "consorcio imobiliario"],
+      "descricao": "Consórcio"
+    }
+  },
+  "atributos": {
+    "taxa_juros": {
+      "sinonimos": ["taxa de juros", "juros", "taxa", "custo efetivo", "cet", "taxa mensal", "percentual"],
+      "tipo": "numero"
+    },
+    "prazo_pagamento": {
+      "sinonimos": ["prazo", "vencimento", "parcelas", "num_parcelas", "número de parcelas", "periodo", "período"],
+      "tipo": "numero"
+    },
+    "valor": {
+      "sinonimos": ["valor", "preço", "preco", "quantia", "montante"],
+      "tipo": "numero"
+    },
+    "combustivel": {
+      "sinonimos": ["combustível", "combustivel", "tipo de combustível", "flex", "gasolina", "diesel", "etanol"],
+      "tipo": "texto"
+    }
+  },
+  "bens": {
+    "Veiculo": {
+      "sinonimos": ["veículo", "veiculo", "carro", "automóvel", "automovel", "auto", "garantia móvel", "garantia movel"],
+      "descricao": "Veículo"
+    },
+    "Imovel": {
+      "sinonimos": ["imóvel", "imovel", "casa", "apartamento", "propriedade", "garantia imobiliária"],
+      "descricao": "Imóvel"
+    }
+  }
+}
